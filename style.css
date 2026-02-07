@@ -1,0 +1,184 @@
+/* --- Estilos Generales (Tipo Folleto de Supermercado) --- */
+body {
+    background-color: #f4f4f4; /* Gris muy claro, como piso de tienda */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* --- Botón de Logout (Estilo Salida de Emergencia) --- */
+#logout {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #dc3545; /* Rojo intenso */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#logout:hover {
+    background-color: #b02a37;
+}
+
+/* --- Contenedor del Formulario (Estilo Etiqueta de Oferta/Ticket) --- */
+section {
+    background-color: #fff;
+    max-width: 500px;
+    margin: 60px auto 30px auto; /* Centrado */
+    padding: 30px;
+    border-radius: 8px;
+    /* Borde superior grueso rojo estilo "Oferta" */
+    border-top: 8px solid #e60012; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    text-align: center;
+    color: #e60012; /* Rojo de supermercado */
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed #ccc; /* Línea de corte de cupón */
+    padding-bottom: 15px;
+}
+
+/* --- Inputs del Formulario --- */
+form label {
+    font-weight: 700;
+    color: #555;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    display: block;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="date"],
+form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+form input:focus {
+    border-color: #28a745; /* Verde al escribir */
+    outline: none;
+    background-color: #fff;
+}
+
+/* --- Botones de Acción (Grandes y Llamativos) --- */
+input[type="submit"], 
+input[type="button"] {
+    width: 48%; /* Botones uno al lado del otro */
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Botón Guardar (Verde - Agregar al carrito) */
+#btnGuardar {
+    background-color: #28a745; 
+    color: white;
+    float: left;
+}
+
+#btnGuardar:hover {
+    background-color: #218838;
+}
+
+/* Botón Actualizar (Amarillo - Atención al cliente) */
+#btnActualizar {
+    background-color: #ffc107;
+    color: #333;
+    float: right;
+}
+
+#btnActualizar:hover {
+    background-color: #e0a800;
+}
+
+/* Limpiar flotados para que el contenedor no se rompa */
+form::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* --- Tabla (Estilo Recibo de Compra) --- */
+.table {
+    width: 90%;
+    margin: 0 auto 50px auto;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #ddd;
+}
+
+.table thead {
+    background-color: #333; /* Cabecera oscura */
+    color: white;
+}
+
+.table thead th {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border: none;
+}
+
+.table tbody tr {
+    border-bottom: 1px dotted #ccc; /* Líneas punteadas como ticket */
+}
+
+.table tbody tr:hover {
+    background-color: #fffbe6; /* Resaltado amarillo suave al pasar mouse */
+}
+
+/* Ajustes Responsive */
+@media (max-width: 600px) {
+    section {
+        margin: 20px;
+        width: auto;
+    }
+    input[type="submit"], 
+    input[type="button"] {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* Clase para tachar la fila completa */
+.tachado {
+    text-decoration: line-through;
+    color: #999; /* Color gris */
+    background-color: #f2f2f2; /* Fondo un poco más oscuro */
+}
+
+/* Estilo para el botón de check */
+.btnCheck {
+    background-color: #17a2b8; /* Color azulito */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btnCheck:hover {
+    background-color: #138496;
+}
+
+}

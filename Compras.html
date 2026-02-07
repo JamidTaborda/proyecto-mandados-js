@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"> 
+    <title>Lista de Mandados</title>
+</head>
+
+<body>
+        <button onclick="location.href='MUNDOMASCOTA.HTML'" id="logout">Salir</button>
+  
+  <section>
+
+        <h2>Administrar Mandados</h2>
+        <form id="signupForm">
+            <label>Mandado / Tarea</label>
+            <input type="text" placeholder="Ej: Ir a la farmacia..." id="producto" required autofocus>
+            
+            <label>Cantidad / Items</label>
+            <input type="number" placeholder="..." id="cantidad" required>
+            
+            <label>Costo Estimado</label>
+            <input type="number" placeholder="..." id="precio" required>
+            
+            <label>Fecha Límite</label>
+            <input type="date" placeholder="..." id="fecha" required>
+            
+            <label>Responsable</label>
+            <input type="text" placeholder="..." id="usuario" required>
+
+            <input type="submit" id="btnGuardar" value="Guardar Tarea">
+            <input type="button" id="btnActualizar" value="Actualizar Tarea">
+        </form>
+                
+  </section>
+
+    <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Mandado</th>
+      <th scope="col">Items</th>
+      <th scope="col">Costo</th>
+      <th scope="col">Fecha</th>
+      <th scope="col">Responsable</th>
+    </tr>
+  </thead>
+  <tbody id="tbody">
+    </tbody>
+</table>
+    <script src="./crudCompras.js"></script>
+</body>
+</html>
